@@ -4,9 +4,13 @@ export interface Todo {
   done: boolean;
 }
 
+// Each new todo gets the next number, so two todos never share an id.
+// (Before, we used Date.now() and two todos made in the same millisecond got the same id. See DEF-01.)
+let nextId = 1;
+
 // Statement coverage: no branches, so one call runs every line.
 export function createTodo(text: string): Todo {
-  return { id: Date.now(), text, done: false };
+  return { id: nextId++, text, done: false };
 }
 
 // Branch coverage: one if, two outcomes.

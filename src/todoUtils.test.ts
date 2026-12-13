@@ -57,3 +57,42 @@ describe("countDone loop coverage", () => {
     expect(result).toBe(2);
   });
 });
+
+// Final project: more white box tests (added by Yisakor)
+
+describe("createTodo statement test after the DEF-01 fix", () => {
+  it("gives a different id to each new todo", () => {
+    const first = createTodo("Buy milk");
+    const second = createTodo("Walk the dog");
+
+    expect(second.id).not.toBe(first.id);
+  });
+});
+
+describe("addTodo branch tests for the original list", () => {
+  it("gives back the same list when the text is blank (true branch)", () => {
+    const todos: Todo[] = [{ id: 1, text: "Buy milk", done: false }];
+    const result = addTodo(todos, "");
+
+    expect(result).toBe(todos);
+  });
+
+  it("does not change the original list when it adds (false branch)", () => {
+    const todos: Todo[] = [];
+    const result = addTodo(todos, "Buy milk");
+
+    expect(todos).toHaveLength(0);
+    expect(result).toHaveLength(1);
+  });
+});
+
+describe("countDone loop test where the if is always false", () => {
+  it("returns 0 when the loop runs but no todo is done", () => {
+    const todos: Todo[] = [
+      { id: 1, text: "Buy milk", done: false },
+      { id: 2, text: "Walk the dog", done: false },
+    ];
+
+    expect(countDone(todos)).toBe(0);
+  });
+});
