@@ -36,6 +36,10 @@ npm run lint
 npm run build
 ```
 
+## Preview the production build
+
+After `npm run build` succeeds, run `npm run preview` and open the local URL printed in the terminal. Run the build again after editing the source to see your changes in the preview.
+
 ## Project files
 - [testing/test-plan.md](testing/test-plan.md)
 - [testing/static-testing.md](testing/static-testing.md)
