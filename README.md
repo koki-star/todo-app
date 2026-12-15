@@ -11,32 +11,41 @@ Built with React, TypeScript and Vite. Tests use Jest. Lint uses ESLint.
 
 ## What we tested
 - Adding todos (blank text, spaces, normal text)
-- Todo ids
+- Todo IDs
 - The "done" count
 - The build and lint
 
-## How to run
+## Run the app
+
+Install dependencies and start the development server.
 
 ```bash
 npm install
 npm run dev
+```
+
+Open the URL Vite prints in the terminal (usually http://localhost:5173).
+
+## Run checks
+
+In a separate terminal, run the tests with coverage, lint the code, and build the app.
+
+```bash
 npm test
 npm run lint
 npm run build
 ```
 
-`npm run dev` opens the app at http://localhost:5173. `npm test` runs all tests and makes the coverage report.
-
 ## Project files
-- `testing/test-plan.md`
-- `testing/static-testing.md`
-- `testing/black-box-testing.md`
-- `testing/white-box-testing.md`
-- `testing/coverage-report.txt`
-- `testing/defects/`
-- `testing/ai-prompts.md`
-- `slides/ad361-final-slides.pptx`
-- `CONTRIBUTIONS.md`
+- [testing/test-plan.md](testing/test-plan.md)
+- [testing/static-testing.md](testing/static-testing.md)
+- [testing/black-box-testing.md](testing/black-box-testing.md)
+- [testing/white-box-testing.md](testing/white-box-testing.md)
+- [testing/coverage-report.txt](testing/coverage-report.txt)
+- [testing/defects/](testing/defects/)
+- [testing/ai-prompts.md](testing/ai-prompts.md)
+- [slides/ad361-final-slides.pdf](slides/ad361-final-slides.pdf)
+- [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
 
 ## AI Transparency
 AI was used to create part of this file and to clean up its writing and formatting.
